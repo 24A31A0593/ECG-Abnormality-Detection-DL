@@ -1,0 +1,17 @@
+{
+  "dataset": "MIT-BIH Arrhythmia Database (PhysioNet mitdb)",
+  "sampling_rate_hz": 360,
+  "window_samples": 256,
+  "num_leads": 2,
+  "num_records": 48,
+  "total_beats": 109451,
+  "normal_beats": 90593,
+  "abnormal_beats": 18858,
+  "train_samples": 76615,
+  "val_samples": 16418,
+  "test_samples": 16418,
+  "classes": {
+    "0": "Normal (N)",
+    "1": "Abnormal (Arrhythmia: S, V, F, Q)"
+  }
+}
