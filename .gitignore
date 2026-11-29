@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data (raw & large processed arrays)
+data/ptbxl/
+data/mitdb/
+data/processed/*.npy
+
+# Model checkpoints
+saved_models/
+
+# Environment
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
